@@ -4,4 +4,10 @@
 
 * npx react-native run-android
 
-* start react-native
+* react-native start
+
+## Comandos que resolvem muitos problemas
+
+* react-native start --reset-cache
+
+* react-native run-android (recriar a aplicação do zero)
