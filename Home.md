@@ -11,3 +11,7 @@
 * react-native start --reset-cache
 
 * react-native run-android (recriar a aplicação do zero)
+
+## Estilização
+
+* Está sendo usado a biblioteca Styled-Components
